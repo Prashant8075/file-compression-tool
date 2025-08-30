@@ -1,0 +1,6 @@
+- Lossless compression and decompression (text and binary files)
+- Handles large files efficiently
+- Clean OOP design (HuffmanNode, HuffmanTree, Compressor, Decompressor)
+- Command-line interface
+- Compression ratio and timing output
+- Cross-platform (Windows, Linux, macOS)
